@@ -39,8 +39,7 @@ Screenshots of the interactive prototype are available in the `screenshots` fold
 ## 🔗 Interactive Prototype
 
 **Figma Prototype:**
-PASTE YOUR FIGMA LINK HERE
-
+https://www.figma.com/make/Zf7PxIK7BjEhrwgPtJR4r9/SkillSwap-Mobile-App-Prototype?fullscreen=1&t=irWU2C8fD8VCJDks-1&code-node-id=0-6
 ## 🎨 Design Focus
 
 The prototype focuses on:
